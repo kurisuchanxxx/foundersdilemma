@@ -1,5 +1,17 @@
 # Founder's Dilemma
 
+**A free startup business game for university classrooms.** Teams found a startup, search for product-market fit, raise capital and face the founder's dilemmas, round after round. Runs in the browser, no install, no server. [English summary below](#english).
+
+[![Play now in the browser](https://img.shields.io/badge/%E2%96%B6%20Play%20now-in%20the%20browser-1f6feb?style=for-the-badge)](https://kurisuchanxxx.github.io/foundersdilemma/play/)
+[![Course kit for instructors](https://img.shields.io/badge/Course%20kit-for%20instructors-2ea043?style=for-the-badge)](docs/corso/README.md)
+[![Website](https://img.shields.io/badge/Website-overview-555?style=for-the-badge)](https://kurisuchanxxx.github.io/foundersdilemma/)
+
+![Founder's Dilemma in 25 seconds: a new game, the dashboard, decisions, market, funding and the end-of-round recap](docs/img/demo.gif)
+
+> **Teaching entrepreneurship?** The game comes with a full course kit in English and Italian (six sessions, slides with teacher notes, instructor guide, student manual, rubrics). Free for non-commercial teaching. Using it in class, or want a demo session? [Open an issue](https://github.com/kurisuchanxxx/foundersdilemma/issues) or [get in touch](https://ctrlstudio.it).
+
+---
+
 **Business game di startup venturing per l'aula universitaria.** I team fondano una startup, cercano il product-market fit, assumono, raccolgono capitali e affrontano i dilemmi del fondatore (ricco o re?), da soli contro i bot oppure in classe, round dopo round.
 
 Gira su **macOS** (Apple silicon e Intel), **Windows** e, come file unico, in **qualsiasi browser**. Interfaccia in inglese (predefinita) e in italiano; la scelta si cambia dalla schermata iniziale e resta salvata. Il link `play/?lang=it` apre direttamente in italiano.
@@ -9,8 +21,6 @@ Gira su **macOS** (Apple silicon e Intel), **Windows** e, come file unico, in **
 Pagina di presentazione, da condividere con docenti e interessati: [kurisuchanxxx.github.io/foundersdilemma](https://kurisuchanxxx.github.io/foundersdilemma/).
 
 ![Cruscotto](docs/img/dashboard.png)
-
-> English summary at the bottom of this page.
 
 ## Indice
 
